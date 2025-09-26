@@ -28,23 +28,17 @@ Due to compute limitations (Colab free tier), the full fine-tuning was not compl
 
 ---
 
-## How to Run
-Clone the repo and open the notebook:
+## Keywords
 
-```bash
-git clone https://github.com/<your-username>/llama4-counseling-assistant.git
-cd llama4-counseling-assistant
-
-
-| **Keyword / Phrase**                       | **Definition (Simple Language)**                                                                  |
-| ------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| **Keywords / Phrase**                       | **Definition (Simple Language)**                                                                  |
+|--------------------------------------------|-------------------------------------------------------------------------------------------------|
 | **LLaMA-4**                                | A large language model by Meta that can generate human-like text and understand complex language. |
 | **Large Language Models (LLMs)**           | AI models trained on massive text to understand and produce natural language.                     |
 | **Mental Health Counseling AI**            | AI systems that provide guidance or empathetic responses for mental health conversations.         |
 | **Empathetic Response Generation**         | Producing replies that are understanding, kind, and sensitive to a user’s feelings.               |
 | **Fine-Tuning**                            | Adjusting a pre-trained model on a specific dataset to perform a particular task better.          |
 | **LoRA (Low-Rank Adaptation)**             | Efficient fine-tuning method that updates only a small subset of model parameters.                |
-| **Parameter-Efficient Fine-Tuning (PEFT)** | Techniques like LoRA that adapt models without changing all weights, saving memory and compute.   |
+| **Parameter-Efficient Fine-Tuning (PEFT)**| Techniques like LoRA that adapt models without changing all weights, saving memory and compute.   |
 | **Prompt Engineering**                     | Crafting input text to guide the model to produce better or more accurate outputs.                |
 | **Chain-of-Thought Reasoning**             | Encouraging a model to “think step by step” before giving a final answer.                         |
 | **4-bit Quantization (bitsandbytes)**      | Reducing model numeric precision to 4 bits to save memory and run large models on small GPUs.     |
